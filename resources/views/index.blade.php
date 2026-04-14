@@ -2551,7 +2551,7 @@
                 <div class="plc ft">
                     <div class="plbadge">⭐ Plus populaire</div>
                     <div class="pln pt">Premium</div>
-                    <div class="plp" style="color:#fff">1 500 <span style="color:rgba(255,255,255,.7)">FCFA</span>
+                    <div class="plp" style="color:#fff">2 000 <span style="color:rgba(255,255,255,.7)">FCFA</span>
                     </div>
                     <div class="plper">par mois</div>
                     <ul class="plf">
@@ -2568,7 +2568,7 @@
                 </div>
                 <div class="plc">
                     <div class="pln pt">Premium Annuel</div>
-                    <div class="plp">14 000 <span>FCFA</span></div>
+                    <div class="plp">18 000 <span>FCFA</span></div>
                     <div class="plper">par an — <strong style="color:var(--ok)">2 mois offerts</strong></div>
                     <ul class="plf">
                         <li><i class="fa-solid fa-check ck"></i>Tout ce qu'inclut Premium</li>
